@@ -1,5 +1,7 @@
 # Blog Preview Card
 
+Live Demo: https://bhoiswati1106-sys.github.io/blog-preview-card-main/
+
 A Frontend Mentor challenge built with HTML and CSS.
 
 ## Built with
